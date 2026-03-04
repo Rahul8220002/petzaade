@@ -1,0 +1,56 @@
+# -------------------------------
+# Node / Backend Essentials
+# -------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+package-lock.json
+
+# -------------------------------
+# Environment & Secrets
+# -------------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------------
+# Logs & Runtime
+# -------------------------------
+logs/
+*.log
+*.out
+*.pid
+*.pid.lock
+coverage/
+.cache/
+.tmp/
+tmp/
+temp/
+
+# -------------------------------
+# Build / Compiled Output
+# -------------------------------
+dist/
+build/
+coverage/
+
+# -------------------------------
+# Uploads & Storage
+# -------------------------------
+uploads/
+storage/
+public/uploads/
+public/temp/
+
+# -------------------------------
+# OS / Editor Files
+# -------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+.env
